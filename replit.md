@@ -4,10 +4,10 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
-Also includes `event_management/` — a standalone C++ console application
-(Event Management Dashboard) that uses OOP and file-based persistence
-(`event_management/data/*.csv`). Run via the `Event Dashboard` workflow or
-`./event_management/run.sh`.
+Includes the `event-dashboard` artifact — a React + Vite Event Management
+Dashboard with admin/student roles, event CRUD, registrations, search, and
+in-browser persistence (localStorage) so data survives reloads. No backend
+required. Demo accounts: `admin/admin123`, `alice/alice123`, `bob/bob123`.
 
 ## Stack
 
