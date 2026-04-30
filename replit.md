@@ -4,6 +4,11 @@
 
 pnpm workspace monorepo using TypeScript. Each package manages its own dependencies.
 
+Also includes `event_management/` — a standalone C++ console application
+(Event Management Dashboard) that uses OOP and file-based persistence
+(`event_management/data/*.csv`). Run via the `Event Dashboard` workflow or
+`./event_management/run.sh`.
+
 ## Stack
 
 - **Monorepo tool**: pnpm workspaces
