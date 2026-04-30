@@ -12,6 +12,7 @@ import { Progress } from "@/components/ui/progress";
 import { Alert, AlertDescription } from "@/components/ui/alert";
 import {
   Calendar, MapPin, CalendarDays, Search, CheckCircle2, Users, Ticket,
+  GraduationCap,
 } from "lucide-react";
 import { store, type User, type Event } from "@/lib/event-store";
 import { useStoreVersion } from "@/hooks/use-store";
@@ -53,11 +54,11 @@ export default function StudentDashboard({ user, onLogout }: StudentDashboardPro
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-lg bg-primary text-primary-foreground flex items-center justify-center">
-              <CalendarDays className="w-5 h-5" />
+              <GraduationCap className="w-5 h-5" />
             </div>
             <div>
               <div className="flex items-center gap-2">
-                <h1 className="font-semibold">Student Dashboard</h1>
+                <h1 className="font-semibold">College Event Portal</h1>
                 <Badge variant="secondary">Student</Badge>
               </div>
               <p className="text-xs text-muted-foreground">Welcome, {user.username}</p>

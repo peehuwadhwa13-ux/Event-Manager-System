@@ -5,7 +5,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Alert, AlertDescription } from "@/components/ui/alert";
-import { CalendarDays, Shield, GraduationCap, UserPlus } from "lucide-react";
+import { GraduationCap as Cap, Shield, GraduationCap, UserPlus } from "lucide-react";
 import { store, type User } from "@/lib/event-store";
 
 interface LoginProps {
@@ -20,11 +20,11 @@ export default function Login({ onLogin }: LoginProps) {
       <div className="w-full max-w-md">
         <div className="text-center mb-8">
           <div className="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-primary text-primary-foreground mb-4 shadow">
-            <CalendarDays className="w-7 h-7" />
+            <Cap className="w-7 h-7" />
           </div>
-          <h1 className="text-3xl font-bold tracking-tight">Event Management</h1>
+          <h1 className="text-3xl font-bold tracking-tight">College Event Management</h1>
           <p className="text-muted-foreground mt-2">
-            Plan, register, and track campus events.
+            Organize campus events, register students, and track turnout.
           </p>
         </div>
 

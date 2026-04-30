@@ -19,6 +19,7 @@ import {
 } from "@/components/ui/alert-dialog";
 import {
   Calendar, Users, ClipboardList, Search, Plus, Trash2, MapPin, CalendarDays,
+  GraduationCap,
 } from "lucide-react";
 import { Progress } from "@/components/ui/progress";
 import { store, type User, type Event } from "@/lib/event-store";
@@ -41,7 +42,7 @@ export default function AdminDashboard({ user, onLogout }: AdminDashboardProps) 
 
   return (
     <DashboardShell
-      title="Admin Dashboard"
+      title="College Event Admin"
       subtitle={`Signed in as ${user.username}`}
       onLogout={onLogout}
       roleBadge="Admin"
@@ -365,7 +366,7 @@ function DashboardShell({
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-9 h-9 rounded-lg bg-primary text-primary-foreground flex items-center justify-center">
-              <CalendarDays className="w-5 h-5" />
+              <GraduationCap className="w-5 h-5" />
             </div>
             <div>
               <div className="flex items-center gap-2">
